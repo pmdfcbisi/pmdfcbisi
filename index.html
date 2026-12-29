@@ -1116,9 +1116,7 @@ a.card:hover .wm,a.card:focus-visible .wm{opacity:.17;transform:scale(1.07) rota
       list.appendChild(p);
       return;
     }
-  // Urutkan grup menurut angka di judulnya (jumlah kartu): 1 paling atas, lalu 2, dst.
-  const countOf = function (g) { return APPS.filter(function (a) { return a.grup === g.k; }).length; };
-  GROUPS.slice().sort(function (x, y) { return countOf(x) - countOf(y); }).forEach(function (g) {
+  GROUPS.forEach(function (g) {
     const items = APPS.filter(function (a) {
       return a.grup === g.k;
     });
